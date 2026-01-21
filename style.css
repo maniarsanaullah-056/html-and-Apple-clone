@@ -183,7 +183,12 @@ button{
     width: 48%;
     height: 500px;
 margin: 10px 6px 10px 10px;
+transform: scale(1);
+transition: all 1s ;
 
+}
+.beta:hover{
+    transform: scale(1.1) skew(10deg) ;
 }
 .baba{
 
